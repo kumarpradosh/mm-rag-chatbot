@@ -1,0 +1,8 @@
+requests
+openai
+faiss-cpu
+python-dotenv
+transformers
+torch
+Pillow
+streamlit
